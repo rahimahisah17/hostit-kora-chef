@@ -2,7 +2,7 @@
 
 A Node.js recipe API built into a container image with ACR Tasks, stored in a private Azure Container Registry, and run on Azure Container Apps with a public HTTPS endpoint, scale to zero, and a canary release from v1 to v2.
 
-📝 **Full write-up:** [Read the article on dev.to](https://dev.to/rahimah_dev/shipping-a-nodejs-api-to-azure-container-apps-cloud-builds-passwordless-pulls-scale-to-zero-and-1onh)
+**Full write-up:** [Read the article on dev.to](https://dev.to/rahimah_dev/shipping-a-nodejs-api-to-azure-container-apps-cloud-builds-passwordless-pulls-scale-to-zero-and-1onh)
 
 ## Architecture
 
