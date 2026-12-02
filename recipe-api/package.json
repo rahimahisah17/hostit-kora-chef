@@ -1,0 +1,8 @@
+{
+  "name": "recipe-api",
+  "version": "2.0.0",
+  "description": "Kora Chef recipe API",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "license": "MIT"
+}
